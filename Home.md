@@ -4,3 +4,8 @@ Welcome to the daily-report-front wiki!
 
 ### 2023-06-15
 * 이미지 업로드 구현 완료 (DB에 CLOB)으로 저장, 사진 업로드가 없는 경우 프로젝트 폴더에 저장된 대체 이미지로 구현 예정
+
+### 2023-06-16
+* 업로드 된 사진이 없는 경우 default image 사용
+* 게시글 내용 입력 textfield 가운데 정렬
+* 댓글 입력 구현 완료
