@@ -13,3 +13,7 @@ Welcome to the daily-report-front wiki!
 ### 2023-06-20
 * 회원가입 페이지 제작 (정규표현식으로 validation 구현)
 * `post할때 formData 형식으로 post해야 백엔드에서 받을 수 있다.`
+
+### 2023-06-27
+* login post의 response로 jwt 받음 
+* jwt payload에 email 정보 들어있는지 decode해보기
