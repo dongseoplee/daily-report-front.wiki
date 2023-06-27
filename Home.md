@@ -14,6 +14,10 @@ Welcome to the daily-report-front wiki!
 * 회원가입 페이지 제작 (정규표현식으로 validation 구현)
 * `post할때 formData 형식으로 post해야 백엔드에서 받을 수 있다.`
 
-### 2023-06-27
+### 2023-06-26
 * login post의 response로 jwt 받음 
-* jwt payload에 email 정보 들어있는지 decode해보기
+* jwt payload에 email 정보 들어있는지 decode 해보기
+
+### 2023-06-27
+* jwt payload에 email 정보 들어있는지 decode 하여 확인 완료
+* 댓글 입력, 게시판 작성, 카드 리스트 등 username을 email 정보로 수정
