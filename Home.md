@@ -21,3 +21,7 @@ Welcome to the daily-report-front wiki!
 ### 2023-06-27
 * jwt payload에 email 정보 들어있는지 decode 하여 확인 완료
 * 댓글 입력, 게시판 작성, 카드 리스트 등 username을 email 정보로 수정
+
+### 2023-06-28
+* 로그아웃 버튼 생성 (jwt 값 null로 변경)
+* 토큰이 만료되었거나 로그아웃 상황일 때 navbar에 "로그인하세요." 클릭 시 로그인 페이지로 이동, 로그인 시 "OOO님 환영합니다." 구현
