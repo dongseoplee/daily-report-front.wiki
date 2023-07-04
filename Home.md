@@ -30,3 +30,6 @@ Welcome to the daily-report-front wiki!
 * 삭제 버튼 클릭 시 삭제 여부 한번 더 물어보는 모달 창 구현
 * axios delete 사용해 board_id를 쿼리 파라미터로 넘긴 후 게시글 삭제 구현
 * axios의 주소는 localhost:8080이 되어야 한다. 생략시 localhost:3000 이기 때문에 404오류 발생
+
+### 2023-07-03
+* 댓글 삭제 버튼 생성
